@@ -1,0 +1,84 @@
+/* Base styles — calm, coherent defaults */
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-size-body);
+  line-height: var(--text-line-body);
+  letter-spacing: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-accent) 18%, var(--color-bg));
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--color-text) 28%, var(--color-bg));
+  text-underline-offset: 4px;
+}
+
+.kn-container {
+  width: 100%;
+  max-width: var(--content-max);
+  margin-inline: auto;
+  padding-inline: var(--space-3);
+}
+
+.kn-prose {
+  max-width: var(--prose-max);
+}
+
+.kn-divider {
+  height: 1px;
+  background: var(--color-border);
+}
+
+/* Type scale */
+.kn-h1, .kn-h2, .kn-h3 {
+  font-family: var(--font-serif);
+  margin: 0;
+  letter-spacing: var(--text-letter-tight);
+}
+
+.kn-h1 {
+  font-size: var(--text-size-h1);
+  line-height: 1.1;
+}
+
+.kn-h2 {
+  font-size: var(--text-size-h2);
+  line-height: 1.2;
+}
+
+.kn-h3 {
+  font-size: var(--text-size-h3);
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+
+.kn-subtext {
+  margin: var(--space-2) 0 0 0;
+  color: var(--color-muted);
+  max-width: var(--prose-max);
+}
+
+.kn-small {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-muted);
+}
+
